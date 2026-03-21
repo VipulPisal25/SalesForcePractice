@@ -4,5 +4,11 @@
     "**/bower_components": true,
     "**/.sf": true,
     "**/.sfdx": true
+<<<<<<< HEAD
   }
+=======
+  },
+  "xml.preferences.showSchemaDocumentationType": "none",
+  "salesforce.einsteinForDevelopers.enableAutocompletions": true
+>>>>>>> 82224b1 (third Use Case)
 }
